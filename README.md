@@ -4,6 +4,7 @@ class AboutMe {
   name     = 'Kerem Kafaf';
   title    = 'Full Stack Developer';
   location = 'Turkey 🇹🇷';
+  coach = 'The Odin Project';
 
   skills = [
     'JavaScript / TypeScript',
