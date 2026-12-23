@@ -7,6 +7,7 @@ class AboutMe {
 
   skills = [
     'JavaScript / TypeScript',
+    'HTML / CSS',
     'React',
     'Googling',
   ];
